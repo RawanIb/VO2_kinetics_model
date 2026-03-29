@@ -1,0 +1,1 @@
+Subject,Weight (kg),Height (cm),Age,protocol_type,protocol_repetition,exercise_duration_sec,vo2_baseline_model_ml_min,vo2_baseline_manual_ml_min,tau_primary_sec,amp_primary_ml_min,time_delay_prim_sec,slope_slow_ml_minsec,peak_vo2_manual_ml_min,peak_vo2_model_ml_min,amp_prime_manual_ml_min,amp_prime_model_ml_min,time_delay_slow_sec,tau_x4_sec,auc_phase3_mL,epoc_mL,o2_deficit_mL
