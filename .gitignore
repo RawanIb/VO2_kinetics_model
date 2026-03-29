@@ -1,0 +1,4 @@
+results/
+*.pkl
+.idea/
+.venv/
